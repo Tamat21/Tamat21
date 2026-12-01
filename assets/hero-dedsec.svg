@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-label="Добро пожаловать на профиль Томатика (Tamat21) — Reverse Engineer">
+  <defs>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.28"/>
+    </pattern>
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#299EFD" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E63B2E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentSplit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#299EFD"/>
+      <stop offset="50%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#E63B2E"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="266" rx="10"/>
+    </clipPath>
+    <g id="dedsecSkull">
+      <!-- Vertical bar skull mirroring ASCII/matrix DedSec avatar -->
+      <rect x="44" y="14" width="6" height="14"/><rect x="53" y="8" width="6" height="26"/>
+      <rect x="62" y="4" width="6" height="36"/><rect x="71" y="2" width="6" height="42"/>
+      <rect x="80" y="2" width="6" height="40"/><rect x="89" y="2" width="6" height="40"/>
+      <rect x="98" y="4" width="6" height="36"/><rect x="107" y="8" width="6" height="26"/>
+      <rect x="116" y="14" width="6" height="14"/>
+      <!-- Upper temples & brow -->
+      <rect x="17" y="44" width="6" height="34"/><rect x="26" y="30" width="6" height="58"/>
+      <rect x="35" y="22" width="6" height="30"/><rect x="35" y="72" width="6" height="26"/>
+      <rect x="44" y="34" width="6" height="14"/><rect x="44" y="76" width="6" height="26"/>
+      <rect x="53" y="40" width="6" height="10"/><rect x="53" y="78" width="6" height="28"/>
+      <rect x="62" y="44" width="6" height="10"/><rect x="62" y="74" width="6" height="36"/>
+      <rect x="71" y="48" width="6" height="18"/><rect x="71" y="72" width="6" height="38"/>
+      <rect x="80" y="46" width="6" height="24"/><rect x="80" y="86" width="6" height="24"/>
+      <rect x="89" y="48" width="6" height="18"/><rect x="89" y="72" width="6" height="38"/>
+      <rect x="98" y="44" width="6" height="10"/><rect x="98" y="74" width="6" height="36"/>
+      <rect x="107" y="40" width="6" height="10"/><rect x="107" y="78" width="6" height="28"/>
+      <rect x="116" y="34" width="6" height="14"/><rect x="116" y="76" width="6" height="26"/>
+      <rect x="125" y="22" width="6" height="30"/><rect x="125" y="72" width="6" height="26"/>
+      <rect x="134" y="30" width="6" height="58"/><rect x="143" y="44" width="6" height="34"/>
+      <!-- Cheekbones & jaw pillars around open mouth -->
+      <rect x="26" y="94" width="6" height="26"/><rect x="35" y="102" width="6" height="32"/>
+      <rect x="44" y="106" width="6" height="44"/><rect x="53" y="110" width="6" height="48"/>
+      <rect x="62" y="144" width="6" height="22"/><rect x="71" y="152" width="6" height="20"/>
+      <rect x="80" y="156" width="6" height="18"/><rect x="89" y="152" width="6" height="20"/>
+      <rect x="98" y="144" width="6" height="22"/><rect x="107" y="110" width="6" height="48"/>
+      <rect x="116" y="106" width="6" height="44"/><rect x="125" y="102" width="6" height="32"/>
+      <rect x="134" y="94" width="6" height="26"/>
+      <!-- Scattered glitch flecks -->
+      <rect x="10" y="58" width="5" height="5"/><rect x="150" y="64" width="5" height="5"/>
+      <rect x="20" y="124" width="5" height="4"/><rect x="142" y="128" width="5" height="4"/>
+      <rect x="56" y="166" width="4" height="6"/><rect x="106" y="166" width="4" height="6"/>
+    </g>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', Menlo, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .skull-cyan { transform: translate(2.5px, 0px); opacity: 0.85; }
+      .skull-red { transform: translate(-2.5px, 0px); opacity: 0.85; }
+      .glitch-cyan { transform: translate(1.8px, 0px); opacity: 0.72; }
+      .glitch-red { transform: translate(-1.8px, 0px); opacity: 0.72; }
+      .term-line-1 { opacity: 1; }
+      .term-line-2, .term-line-3 { opacity: 0; }
+      .scan-beam { opacity: 0; }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .skull-cyan { animation: rgbRight 6.5s ease-in-out infinite; }
+        .skull-red { animation: rgbLeft 6.5s ease-in-out infinite; }
+        .glitch-cyan { animation: textGlitchC 7s steps(2, end) infinite; }
+        .glitch-red { animation: textGlitchR 7s steps(2, end) infinite; }
+        .scan-beam { opacity: 1; animation: scanSweep 5.5s linear infinite; }
+        .cursor-blink { animation: cursorPulse 1.2s ease-in-out infinite; }
+        .term-line-1 { animation: termSlot 12s ease-in-out infinite 0s; }
+        .term-line-2 { animation: termSlot 12s ease-in-out infinite -8s; }
+        .term-line-3 { animation: termSlot 12s ease-in-out infinite -4s; }
+      }
+
+      @keyframes rgbRight {
+        0%, 72%, 100% { transform: translate(2.5px, 0px); }
+        75% { transform: translate(5px, -1px); }
+        78% { transform: translate(1px, 1px); }
+        81% { transform: translate(2.5px, 0px); }
+      }
+      @keyframes rgbLeft {
+        0%, 72%, 100% { transform: translate(-2.5px, 0px); }
+        75% { transform: translate(-5px, 1px); }
+        78% { transform: translate(-1px, -1px); }
+        81% { transform: translate(-2.5px, 0px); }
+      }
+      @keyframes textGlitchC {
+        0%, 82%, 100% { transform: translate(1.8px, 0px); }
+        85% { transform: translate(4px, -1px); }
+        88% { transform: translate(0.5px, 0px); }
+        91% { transform: translate(3px, 1px); }
+        94% { transform: translate(1.8px, 0px); }
+      }
+      @keyframes textGlitchR {
+        0%, 82%, 100% { transform: translate(-1.8px, 0px); }
+        85% { transform: translate(-4px, 1px); }
+        88% { transform: translate(-0.5px, 0px); }
+        91% { transform: translate(-3px, -1px); }
+        94% { transform: translate(-1.8px, 0px); }
+      }
+      @keyframes scanSweep {
+        0% { transform: translateY(-40px); }
+        100% { transform: translateY(290px); }
+      }
+      @keyframes cursorPulse {
+        0%, 45% { opacity: 1; }
+        55%, 90% { opacity: 0.15; }
+        100% { opacity: 1; }
+      }
+      @keyframes termSlot {
+        0%, 27% { opacity: 1; transform: translateY(0px); }
+        31%, 96% { opacity: 0; transform: translateY(4px); }
+        100% { opacity: 1; transform: translateY(0px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer pitch-black DedSec canvas -->
+  <rect x="1" y="1" width="898" height="268" rx="10" fill="#050608" stroke="#1E293B" stroke-width="1.5"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Subtle tech grid -->
+    <g stroke="#0D1117" stroke-width="1">
+      <line x1="230" y1="0" x2="230" y2="270"/>
+      <line x1="0" y1="148" x2="900" y2="148" stroke-opacity="0.45"/>
+    </g>
+
+    <!-- Left skull stage -->
+    <rect x="18" y="18" width="194" height="234" rx="8" fill="#000000" stroke="#1E293B" stroke-width="1"/>
+    <g transform="translate(32, 42)">
+      <use href="#dedsecSkull" fill="#E63B2E" class="skull-red"/>
+      <use href="#dedsecSkull" fill="#299EFD" class="skull-cyan"/>
+      <use href="#dedsecSkull" fill="#E6F7F8"/>
+      <!-- Tiny ASCII noise accents matching avatar -->
+      <text x="12" y="42" class="mono" font-size="9" fill="#67E8F9" opacity="0.75">%</text>
+      <text x="148" y="48" class="mono" font-size="9" fill="#E63B2E" opacity="0.8">#</text>
+      <text x="8" y="152" class="mono" font-size="9" fill="#E63B2E" opacity="0.75">0x</text>
+      <text x="142" y="156" class="mono" font-size="9" fill="#67E8F9" opacity="0.75">7F</text>
+    </g>
+
+    <!-- CRT scanlines overlay and slow sweeping scan beam -->
+    <rect x="2" y="2" width="896" height="266" fill="url(#scanlines)" pointer-events="none"/>
+    <rect x="2" y="0" width="896" height="28" fill="url(#beamGrad)" class="scan-beam" pointer-events="none"/>
+  </g>
+
+  <!-- DedSec corner brackets -->
+  <path d="M12 28 L12 12 L28 12" fill="none" stroke="#299EFD" stroke-width="2"/>
+  <path d="M872 12 L888 12 L888 28" fill="none" stroke="#E63B2E" stroke-width="2"/>
+  <path d="M12 242 L12 258 L28 258" fill="none" stroke="#E63B2E" stroke-width="2"/>
+  <path d="M872 258 L888 258 L888 242" fill="none" stroke="#299EFD" stroke-width="2"/>
+
+  <!-- Right main welcome & identity block -->
+  <text x="242" y="52" class="mono" font-size="13" fill="#67E8F9">root@tamat21:~$ ./welcome.sh --reverse</text>
+  <text x="868" y="52" class="mono" font-size="11.5" fill="#94A3B8" text-anchor="end">[ PID 0x21 · ACTIVE ]</text>
+
+  <!-- Glitching Russian welcome title -->
+  <text x="242" y="96" class="sans glitch-red" font-size="24.5" font-weight="800" letter-spacing="0.4" fill="#E63B2E">ДОБРО ПОЖАЛОВАТЬ НА МОЙ ПРОФИЛЬ</text>
+  <text x="242" y="96" class="sans glitch-cyan" font-size="24.5" font-weight="800" letter-spacing="0.4" fill="#299EFD">ДОБРО ПОЖАЛОВАТЬ НА МОЙ ПРОФИЛЬ</text>
+  <text x="242" y="96" class="sans" font-size="24.5" font-weight="800" letter-spacing="0.4" fill="#E6F7F8">ДОБРО ПОЖАЛОВАТЬ НА МОЙ ПРОФИЛЬ</text>
+
+  <!-- Identity line -->
+  <text x="242" y="132" class="sans">
+    <tspan fill="#FF3B30" font-size="18" font-weight="800" letter-spacing="0.8">ТОМАТИК</tspan>
+    <tspan fill="#64748B" font-size="16" font-weight="600">  //  </tspan>
+    <tspan fill="#67E8F9" font-size="15.5" font-weight="700" letter-spacing="1.2">REVERSE ENGINEER</tspan>
+    <tspan fill="#94A3B8" font-size="14" font-weight="500">  ·  реверс-инженер</tspan>
+  </text>
+
+  <!-- Divider accent line -->
+  <rect x="242" y="146" width="626" height="1.5" fill="url(#accentSplit)" opacity="0.65"/>
+
+  <!-- Terminal animated status box -->
+  <rect x="242" y="162" width="626" height="74" rx="6" fill="#0A0D12" stroke="#1E293B" stroke-width="1"/>
+  <rect x="242" y="162" width="4" height="74" rx="2" fill="#299EFD"/>
+
+  <text x="258" y="182" class="mono" font-size="11" fill="#64748B">// tty0 :: session active</text>
+  <rect x="424" y="172" width="7" height="12" fill="#67E8F9" class="cursor-blink"/>
+
+  <text x="258" y="214" class="mono term-line-1" font-size="13.5">
+    <tspan fill="#299EFD" font-weight="700">&gt; whoami</tspan>
+    <tspan fill="#64748B"> :: </tspan>
+    <tspan fill="#E6F7F8">Томатик: разбираю бинарники и снимаю защиты</tspan>
+  </text>
+  <text x="258" y="214" class="mono term-line-2" font-size="13.5">
+    <tspan fill="#E63B2E" font-weight="700">&gt; stack</tspan>
+    <tspan fill="#64748B">  :: </tspan>
+    <tspan fill="#E6F7F8">IDA Pro · Binary Ninja · x64dbg · WinDbg · Frida</tspan>
+  </text>
+  <text x="258" y="214" class="mono term-line-3" font-size="13.5">
+    <tspan fill="#67E8F9" font-weight="700">&gt; target</tspan>
+    <tspan fill="#64748B"> :: </tspan>
+    <tspan fill="#E6F7F8">PE / ELF / APK / .NET · память · хуки · трафик</tspan>
+  </text>
+</svg>

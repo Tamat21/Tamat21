@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-label="Арсенал для реверса: 16 инструментов">
+  <defs>
+    <linearGradient id="crtVert" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#299EFD" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#E63B2E" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="boardClip">
+      <rect x="1" y="1" width="898" height="538" rx="8"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', Menlo, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .board-scan { opacity: 0; }
+      @media (prefers-reduced-motion: no-preference) {
+        .board-scan { opacity: 1; animation: boardSweep 8s linear infinite; }
+        .status-dot { animation: dotPulse 2.4s ease-in-out infinite; }
+      }
+      @keyframes boardSweep {
+        0% { transform: translateY(-60px); }
+        100% { transform: translateY(560px); }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="538" rx="8" fill="#050608" stroke="#1E293B" stroke-width="1.5"/>
+
+  <g clip-path="url(#boardClip)">
+    <!-- Board header -->
+    <rect x="1" y="1" width="898" height="38" fill="#0A0D12"/>
+    <line x1="1" y1="39" x2="899" y2="39" stroke="#1E293B" stroke-width="1"/>
+    <rect x="18" y="14" width="10" height="10" rx="2" fill="#299EFD" class="status-dot"/>
+    <text x="36" y="24" class="mono" font-size="13" font-weight="700" fill="#E6F7F8">ARSENAL // ПРОГРАММЫ ДЛЯ РЕВЕРСА</text>
+    <text x="876" y="24" class="mono" font-size="11.5" fill="#67E8F9" text-anchor="end">16 TOOLS · VERIFIED</text>
+
+    <!-- ROW 1: ДИЗАССЕМБЛЕРЫ И ДЕКОМПИЛЯТОРЫ -->
+    <text x="25" y="61" class="mono" font-size="11" font-weight="700" fill="#67E8F9" letter-spacing="0.8">// ДИЗАССЕМБЛЕРЫ И ДЕКОМПИЛЯТОРЫ</text>
+
+    <!-- 1. IDA Pro -->
+    <g transform="translate(25, 70)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#67E8F9" stroke-width="1.6" fill="none">
+        <rect x="24" y="21" width="12" height="6" rx="1"/>
+        <rect x="17" y="39" width="10" height="6" rx="1"/>
+        <rect x="33" y="39" width="10" height="6" rx="1"/>
+        <path d="M30 27 L30 33 L22 33 L22 39 M30 33 L38 33 L38 39"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">IDA Pro</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">x86/x64 · Hex-Rays</text>
+    </g>
+
+    <!-- 2. Binary Ninja -->
+    <g transform="translate(241, 70)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#67E8F9" stroke-width="1.6" fill="none" stroke-linejoin="round">
+        <polygon points="30,21 33,29 41,34 33,37 30,45 27,37 19,34 27,29"/>
+        <circle cx="30" cy="34" r="2.2" fill="#E63B2E" stroke="none"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">Binary Ninja</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">IL · Binary Analysis</text>
+    </g>
+
+    <!-- 3. Rizin -->
+    <g transform="translate(457, 70)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#67E8F9" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 26 L26 32 L20 38"/>
+        <line x1="28" y1="38" x2="38" y2="38"/>
+        <circle cx="38" cy="26" r="2.5" stroke="#E63B2E"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">Rizin</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">CLI · Scriptable RE</text>
+    </g>
+
+    <!-- 4. JADX -->
+    <g transform="translate(673, 70)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#67E8F9" stroke-width="1.6" fill="none" stroke-linejoin="round">
+        <polygon points="30,21 40,26.5 40,37.5 30,43 20,37.5 20,26.5"/>
+        <path d="M20 26.5 L30 32 L40 26.5 M30 32 L30 43"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">JADX</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Android · DEX to Java</text>
+    </g>
+
+    <!-- ROW 2: ОТЛАДКА, ХУКИНГ И .NET -->
+    <text x="25" y="170" class="mono" font-size="11" font-weight="700" fill="#FF3B30" letter-spacing="0.8">// ОТЛАДКА, ХУКИНГ И .NET</text>
+
+    <!-- 5. x64dbg -->
+    <g transform="translate(25, 179)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#FF3B30" stroke-width="1.7" fill="none">
+        <circle cx="30" cy="34" r="9"/>
+        <circle cx="30" cy="34" r="2.5" fill="#67E8F9" stroke="none"/>
+        <path d="M30 21 L30 25 M30 43 L30 47 M17 34 L21 34 M39 34 L43 34"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">x64dbg</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">User-mode Debugger</text>
+    </g>
+
+    <!-- 6. WinDbg -->
+    <g transform="translate(241, 179)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#FF3B30" stroke-width="1.6" fill="none">
+        <rect x="20" y="24" width="9" height="9" rx="1"/>
+        <rect x="31" y="24" width="9" height="9" rx="1" stroke="#67E8F9"/>
+        <rect x="20" y="35" width="9" height="9" rx="1" stroke="#67E8F9"/>
+        <rect x="31" y="35" width="9" height="9" rx="1"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">WinDbg</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Kernel &amp; Crash Debug</text>
+    </g>
+
+    <!-- 7. Frida -->
+    <g transform="translate(457, 179)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#FF3B30" stroke-width="1.8" fill="none" stroke-linecap="round">
+        <path d="M35 23 C28 23, 27 28, 27 36 C27 42, 22 44, 19 41"/>
+        <line x1="23" y1="31" x2="34" y2="31" stroke="#67E8F9"/>
+        <circle cx="38" cy="39" r="2.5" stroke="#67E8F9"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">Frida</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Dynamic Hooking</text>
+    </g>
+
+    <!-- 8. dnSpy -->
+    <g transform="translate(673, 179)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#FF3B30" stroke-width="1.6" fill="none" stroke-linejoin="round">
+        <polygon points="30,21 41,34 30,45 19,34"/>
+        <line x1="25" y1="34" x2="35" y2="34" stroke="#67E8F9"/>
+        <line x1="30" y1="28" x2="30" y2="40" stroke="#67E8F9"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">dnSpy</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">.NET · IL Decompiler</text>
+    </g>
+
+    <!-- ROW 3: ТРИАЖ И СТАТИЧЕСКИЙ АНАЛИЗ -->
+    <text x="25" y="279" class="mono" font-size="11" font-weight="700" fill="#67E8F9" letter-spacing="0.8">// ТРИАЖ И СТАТИЧЕСКИЙ АНАЛИЗ</text>
+
+    <!-- 9. Detect It Easy -->
+    <g transform="translate(25, 288)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#67E8F9" stroke-width="1.6" fill="none">
+        <path d="M18 34 C22 26, 38 26, 42 34 C38 42, 22 42, 18 34 Z"/>
+        <circle cx="30" cy="34" r="3.5" stroke="#E63B2E"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13" font-weight="700" fill="#E6F7F8">Detect It Easy</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Packers &amp; Signatures</text>
+    </g>
+
+    <!-- 10. System Informer -->
+    <g transform="translate(241, 288)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#67E8F9" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="18" y="23" width="24" height="22" rx="3" stroke="#1E293B"/>
+        <polyline points="19,35 24,35 27,26 32,41 35,33 41,33"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13" font-weight="700" fill="#E6F7F8">System Informer</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Processes &amp; Handles</text>
+    </g>
+
+    <!-- 11. Capa -->
+    <g transform="translate(457, 288)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g fill="#67E8F9">
+        <rect x="20" y="24" width="5" height="5" rx="1"/><rect x="27.5" y="24" width="5" height="5" rx="1"/>
+        <rect x="35" y="24" width="5" height="5" rx="1" fill="#E63B2E"/>
+        <rect x="20" y="31.5" width="5" height="5" rx="1"/><rect x="27.5" y="31.5" width="5" height="5" rx="1" fill="#E63B2E"/>
+        <rect x="35" y="31.5" width="5" height="5" rx="1"/>
+        <rect x="20" y="39" width="5" height="5" rx="1"/><rect x="27.5" y="39" width="5" height="5" rx="1"/><rect x="35" y="39" width="5" height="5" rx="1"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">Capa</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Capability Rules</text>
+    </g>
+
+    <!-- 12. FLOSS -->
+    <g transform="translate(673, 288)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <text x="30" y="38" class="mono" font-size="13" font-weight="700" fill="#67E8F9" text-anchor="middle">"0x"</text>
+      <line x1="20" y1="43" x2="40" y2="43" stroke="#E63B2E" stroke-width="1.6"/>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">FLOSS</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Obfuscated Strings</text>
+    </g>
+
+    <!-- ROW 4: СИМВОЛИКА И СЕТЕВОЙ АНАЛИЗ -->
+    <text x="25" y="388" class="mono" font-size="11" font-weight="700" fill="#FF3B30" letter-spacing="0.8">// СИМВОЛИКА И СЕТЕВОЙ АНАЛИЗ</text>
+
+    <!-- 13. angr -->
+    <g transform="translate(25, 397)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#FF3B30" stroke-width="1.6" fill="none">
+        <circle cx="30" cy="24" r="2.8" fill="#67E8F9" stroke="none"/>
+        <circle cx="22" cy="42" r="2.8"/>
+        <circle cx="38" cy="42" r="2.8" stroke="#67E8F9"/>
+        <path d="M30 27 L30 33 L22 39 M30 33 L38 39"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">angr</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Symbolic Execution</text>
+    </g>
+
+    <!-- 14. Burp Suite -->
+    <g transform="translate(241, 397)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#FF3B30" stroke-width="1.6" fill="none" stroke-linejoin="round">
+        <path d="M30 21 L40 25 L40 33 C40 39, 35 43, 30 45 C25 43, 20 39, 20 33 L20 25 Z"/>
+        <path d="M26 30 L34 30 M26 36 L34 36" stroke="#67E8F9"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">Burp Suite</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">HTTP/WS Intercept</text>
+    </g>
+
+    <!-- 15. Wireshark -->
+    <g transform="translate(457, 397)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#67E8F9" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 40 L25 40 C26 29, 31 24, 37 22 C34 29, 35 36, 38 40 L41 40"/>
+        <line x1="19" y1="43" x2="41" y2="43" stroke="#FF3B30"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">Wireshark</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Packet Forensics</text>
+    </g>
+
+    <!-- 16. Nmap -->
+    <g transform="translate(673, 397)">
+      <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+      <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
+      <rect x="12" y="16" width="36" height="36" rx="6" fill="#050608" stroke="#1E293B" stroke-width="1"/>
+      <g stroke="#FF3B30" stroke-width="1.6" fill="none">
+        <circle cx="30" cy="34" r="10"/>
+        <circle cx="30" cy="34" r="5" stroke="#67E8F9"/>
+        <line x1="30" y1="34" x2="38" y2="26" stroke="#67E8F9"/>
+        <circle cx="30" cy="34" r="1.8" fill="#E6F7F8" stroke="none"/>
+      </g>
+      <text x="58" y="31" class="sans" font-size="13.5" font-weight="700" fill="#E6F7F8">Nmap</text>
+      <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Network Recon</text>
+    </g>
+
+    <!-- Bottom terminal status strip -->
+    <rect x="25" y="486" width="850" height="34" rx="5" fill="#0A0D12" stroke="#1E293B" stroke-width="1"/>
+    <text x="40" y="507" class="mono" font-size="11.5" fill="#94A3B8">&gt; env: Windows x64 · IDA / Binja / x64dbg / WinDbg / Frida / Burp ready</text>
+    <text x="860" y="507" class="mono" font-size="11.5" fill="#67E8F9" text-anchor="end">CRC32: 0xTAMAT21</text>
+
+    <!-- Gentle vertical CRT beam -->
+    <rect x="1" y="0" width="898" height="44" fill="url(#crtVert)" class="board-scan" pointer-events="none"/>
+  </g>
+</svg>
