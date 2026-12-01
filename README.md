@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="./assets/hero-dedsec.svg" width="900" alt="Добро пожаловать на профиль Томатика (Tamat21) — Reverse Engineer" />
+  <img src="./assets/hero-banner.svg" width="900" alt="Добро пожаловать на профиль Томатика (Tamat21) — Reverse Engineer" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/divider-glitch.svg" width="900" alt="" />
+  <img src="./assets/divider-pulse.svg" width="900" alt="" />
 </div>
 
 <h2 align="center">Обо мне</h2>
@@ -15,19 +15,19 @@
 </p>
 
 <div align="center">
-  <img src="./assets/about-terminal.svg" width="900" alt="Профиль Томатика: направления работы и форматы" />
+  <img src="./assets/about-card.svg" width="900" alt="Профиль Томатика: направления работы и форматы" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/divider-glitch.svg" width="900" alt="" />
+  <img src="./assets/divider-pulse.svg" width="900" alt="" />
 </div>
 
 <h2 align="center">Арсенал для реверса</h2>
 
 <div align="center">
-  <img src="./assets/re-arsenal.svg" width="900" alt="Программы для реверс-инжиниринга: IDA Pro, Binary Ninja, Rizin, JADX, x64dbg, WinDbg, Frida, dnSpy, Detect It Easy, System Informer, Capa, FLOSS, angr, Burp Suite, Wireshark, Nmap" />
+  <img src="./assets/arsenal-grid.svg" width="900" alt="Программы для реверс-инжиниринга: IDA Pro, Binary Ninja, Rizin, JADX, x64dbg, WinDbg, Frida, dnSpy, Detect It Easy, System Informer, Capa, FLOSS, angr, Burp Suite, Wireshark, Nmap" />
 </div>
 
 <br/>
@@ -49,5 +49,5 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/footer-dedsec.svg" width="900" alt="Tamat21 // Томатик" />
+  <img src="./assets/footer-wave.svg" width="900" alt="Tamat21 // Томатик" />
 </div>

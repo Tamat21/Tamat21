@@ -2,28 +2,23 @@
   <defs>
     <linearGradient id="crtVert" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#299EFD" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#67E8F9" stop-opacity="0.08"/>
+      <stop offset="65%" stop-color="#67E8F9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#E63B2E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stripPulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#299EFD" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#E63B2E" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="boardClip">
       <rect x="1" y="1" width="898" height="538" rx="8"/>
     </clipPath>
+    <clipPath id="stripClip">
+      <rect x="25" y="486" width="850" height="34" rx="5"/>
+    </clipPath>
     <style>
       .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Consolas', 'SFMono-Regular', Menlo, monospace; }
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
-      .board-scan { opacity: 0; }
-      @media (prefers-reduced-motion: no-preference) {
-        .board-scan { opacity: 1; animation: boardSweep 8s linear infinite; }
-        .status-dot { animation: dotPulse 2.4s ease-in-out infinite; }
-      }
-      @keyframes boardSweep {
-        0% { transform: translateY(-60px); }
-        100% { transform: translateY(560px); }
-      }
-      @keyframes dotPulse {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
-      }
     </style>
   </defs>
 
@@ -33,14 +28,19 @@
     <!-- Board header -->
     <rect x="1" y="1" width="898" height="38" fill="#0A0D12"/>
     <line x1="1" y1="39" x2="899" y2="39" stroke="#1E293B" stroke-width="1"/>
-    <rect x="18" y="14" width="10" height="10" rx="2" fill="#299EFD" class="status-dot"/>
+    <rect x="18" y="14" width="10" height="10" rx="2" fill="#299EFD">
+      <animate attributeName="fill" values="#299EFD;#67E8F9;#E63B2E;#299EFD" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
     <text x="36" y="24" class="mono" font-size="13" font-weight="700" fill="#E6F7F8">ARSENAL // ПРОГРАММЫ ДЛЯ РЕВЕРСА</text>
     <text x="876" y="24" class="mono" font-size="11.5" fill="#67E8F9" text-anchor="end">16 TOOLS · VERIFIED</text>
 
     <!-- ROW 1: ДИЗАССЕМБЛЕРЫ И ДЕКОМПИЛЯТОРЫ -->
-    <text x="25" y="61" class="mono" font-size="11" font-weight="700" fill="#67E8F9" letter-spacing="0.8">// ДИЗАССЕМБЛЕРЫ И ДЕКОМПИЛЯТОРЫ</text>
+    <circle cx="28" cy="57" r="3" fill="#67E8F9">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="37" y="61" class="mono" font-size="11" font-weight="700" fill="#67E8F9" letter-spacing="0.8">// ДИЗАССЕМБЛЕРЫ И ДЕКОМПИЛЯТОРЫ</text>
 
-    <!-- 1. IDA Pro -->
     <g transform="translate(25, 70)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
@@ -55,7 +55,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">x86/x64 · Hex-Rays</text>
     </g>
 
-    <!-- 2. Binary Ninja -->
     <g transform="translate(241, 70)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
@@ -68,7 +67,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">IL · Binary Analysis</text>
     </g>
 
-    <!-- 3. Rizin -->
     <g transform="translate(457, 70)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
@@ -82,7 +80,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">CLI · Scriptable RE</text>
     </g>
 
-    <!-- 4. JADX -->
     <g transform="translate(673, 70)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
@@ -96,9 +93,11 @@
     </g>
 
     <!-- ROW 2: ОТЛАДКА, ХУКИНГ И .NET -->
-    <text x="25" y="170" class="mono" font-size="11" font-weight="700" fill="#FF3B30" letter-spacing="0.8">// ОТЛАДКА, ХУКИНГ И .NET</text>
+    <circle cx="28" cy="166" r="3" fill="#FF3B30">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="37" y="170" class="mono" font-size="11" font-weight="700" fill="#FF3B30" letter-spacing="0.8">// ОТЛАДКА, ХУКИНГ И .NET</text>
 
-    <!-- 5. x64dbg -->
     <g transform="translate(25, 179)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
@@ -112,7 +111,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">User-mode Debugger</text>
     </g>
 
-    <!-- 6. WinDbg -->
     <g transform="translate(241, 179)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
@@ -127,7 +125,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Kernel &amp; Crash Debug</text>
     </g>
 
-    <!-- 7. Frida -->
     <g transform="translate(457, 179)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
@@ -141,7 +138,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Dynamic Hooking</text>
     </g>
 
-    <!-- 8. dnSpy -->
     <g transform="translate(673, 179)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
@@ -156,9 +152,11 @@
     </g>
 
     <!-- ROW 3: ТРИАЖ И СТАТИЧЕСКИЙ АНАЛИЗ -->
-    <text x="25" y="279" class="mono" font-size="11" font-weight="700" fill="#67E8F9" letter-spacing="0.8">// ТРИАЖ И СТАТИЧЕСКИЙ АНАЛИЗ</text>
+    <circle cx="28" cy="275" r="3" fill="#67E8F9">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="37" y="279" class="mono" font-size="11" font-weight="700" fill="#67E8F9" letter-spacing="0.8">// ТРИАЖ И СТАТИЧЕСКИЙ АНАЛИЗ</text>
 
-    <!-- 9. Detect It Easy -->
     <g transform="translate(25, 288)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
@@ -171,7 +169,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Packers &amp; Signatures</text>
     </g>
 
-    <!-- 10. System Informer -->
     <g transform="translate(241, 288)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
@@ -184,7 +181,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Processes &amp; Handles</text>
     </g>
 
-    <!-- 11. Capa -->
     <g transform="translate(457, 288)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
@@ -200,7 +196,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Capability Rules</text>
     </g>
 
-    <!-- 12. FLOSS -->
     <g transform="translate(673, 288)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#299EFD"/>
@@ -212,9 +207,11 @@
     </g>
 
     <!-- ROW 4: СИМВОЛИКА И СЕТЕВОЙ АНАЛИЗ -->
-    <text x="25" y="388" class="mono" font-size="11" font-weight="700" fill="#FF3B30" letter-spacing="0.8">// СИМВОЛИКА И СЕТЕВОЙ АНАЛИЗ</text>
+    <circle cx="28" cy="384" r="3" fill="#FF3B30">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" begin="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="37" y="388" class="mono" font-size="11" font-weight="700" fill="#FF3B30" letter-spacing="0.8">// СИМВОЛИКА И СЕТЕВОЙ АНАЛИЗ</text>
 
-    <!-- 13. angr -->
     <g transform="translate(25, 397)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
@@ -229,7 +226,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Symbolic Execution</text>
     </g>
 
-    <!-- 14. Burp Suite -->
     <g transform="translate(241, 397)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
@@ -242,7 +238,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">HTTP/WS Intercept</text>
     </g>
 
-    <!-- 15. Wireshark -->
     <g transform="translate(457, 397)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
@@ -255,7 +250,6 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Packet Forensics</text>
     </g>
 
-    <!-- 16. Nmap -->
     <g transform="translate(673, 397)">
       <rect width="202" height="68" rx="6" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
       <rect width="3" height="68" rx="1.5" fill="#E63B2E"/>
@@ -270,12 +264,21 @@
       <text x="58" y="49" class="mono" font-size="10.5" fill="#94A3B8">Network Recon</text>
     </g>
 
-    <!-- Bottom terminal status strip -->
+    <!-- Bottom terminal status strip with live progress beam -->
     <rect x="25" y="486" width="850" height="34" rx="5" fill="#0A0D12" stroke="#1E293B" stroke-width="1"/>
+    <g clip-path="url(#stripClip)">
+      <rect x="-180" y="518" width="180" height="2" fill="url(#stripPulse)">
+        <animate attributeName="x" values="-180;880" dur="3.0s" repeatCount="indefinite"/>
+      </rect>
+    </g>
     <text x="40" y="507" class="mono" font-size="11.5" fill="#94A3B8">&gt; env: Windows x64 · IDA / Binja / x64dbg / WinDbg / Frida / Burp ready</text>
     <text x="860" y="507" class="mono" font-size="11.5" fill="#67E8F9" text-anchor="end">CRC32: 0xTAMAT21</text>
 
-    <!-- Gentle vertical CRT beam -->
-    <rect x="1" y="0" width="898" height="44" fill="url(#crtVert)" class="board-scan" pointer-events="none"/>
+    <!-- Clearly visible CRT laser sweep across the board -->
+    <g pointer-events="none">
+      <rect x="1" y="0" width="898" height="54" fill="url(#crtVert)"/>
+      <rect x="1" y="52" width="898" height="1.5" fill="#67E8F9" opacity="0.35"/>
+      <animateTransform attributeName="transform" type="translate" values="0 -56;0 550" dur="4.2s" repeatCount="indefinite"/>
+    </g>
   </g>
 </svg>
