@@ -1,22 +1,8 @@
-<div align="center">
-  <img src="./assets/ascii-hero.svg" width="900" alt="Добро пожаловать на профиль Томатика (Tamat21) — Reverse Engineer" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/ascii-divider.svg" width="900" alt="" />
-</div>
-
-<h2 align="center">Обо мне</h2>
+<h1 align="center">Томатик (<code>Tamat21</code>)</h1>
 
 <p align="center">
-  Привет, я <b>Томатик</b> (<code>Tamat21</code>), реверс-инженер. Исследую нативные и управляемые программы, ищу уязвимости и скрытую логику, снимаю обфускацию, ставлю хуки в рантайме и разбираю сетевой трафик.
+  Привет, я <b>Томатик</b> (<code>Tamat21</code>) — реверс-инженер. Исследую нативные и управляемые программы, ищу уязвимости и скрытую логику, снимаю обфускацию, ставлю хуки в рантайме и разбираю сетевой трафик.
 </p>
-
-<div align="center">
-  <img src="./assets/ascii-about.svg" width="900" alt="Профиль Томатика: направления работы и форматы" />
-</div>
 
 <br/>
 
