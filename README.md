@@ -1,8 +1,6 @@
-<h1 align="center">Томатик (<code>Tamat21</code>)</h1>
-
-<p align="center">
-  Привет, я <b>Томатик</b> (<code>Tamat21</code>) — реверс-инженер. Исследую нативные и управляемые программы, ищу уязвимости и скрытую логику, снимаю обфускацию, ставлю хуки в рантайме и разбираю сетевой трафик.
-</p>
+<div align="center">
+  <img src="./assets/hero.png" width="640" alt="Tamat21" />
+</div>
 
 <br/>
 
@@ -36,11 +34,11 @@
   <img src="./assets/ascii-divider.svg" width="900" alt="" />
 </div>
 
-<h2 align="center">Арсенал для реверса</h2>
+<h2 align="center">Обо мне</h2>
 
-<div align="center">
-  <img src="./assets/ascii-arsenal.svg" width="900" alt="Программы для реверс-инжиниринга: IDA Pro, Binary Ninja, Rizin, JADX, x64dbg, WinDbg, Frida, dnSpy, Detect It Easy, System Informer, Capa, FLOSS, angr, Burp Suite, Wireshark, Nmap" />
-</div>
+<p align="center">
+  Привет, я <b>Томатик</b> (<code>Tamat21</code>) — реверс-инженер. Исследую нативные и управляемые программы, ищу уязвимости и скрытую логику, снимаю обфускацию, ставлю хуки в рантайме и разбираю сетевой трафик.
+</p>
 
 <br/>
 
