@@ -4,10 +4,6 @@
 
 <br/>
 
-<div align="center">
-  <img src="./assets/ascii-divider.svg" width="900" alt="" />
-</div>
-
 <h2 align="center">Скиллы экономии токенов для Google Antigravity</h2>
 
 <p align="center">
@@ -26,18 +22,6 @@
 
 <br/>
 
-<div align="center">
-  <img src="./assets/ascii-divider.svg" width="900" alt="" />
-</div>
-
-<h2 align="center">Обо мне</h2>
-
-<p align="center">
-  Привет, я <b>Томатик</b> (<code>Tamat21</code>) — реверс-инженер. Исследую нативные и управляемые программы, ищу уязвимости и скрытую логику, снимаю обфускацию, ставлю хуки в рантайме и разбираю сетевой трафик.
-</p>
-
-<br/>
-
 <h3 align="center">Языки и окружение</h3>
 
 <div align="center">
@@ -50,10 +34,4 @@
   <img src="https://img.shields.io/badge/Linux-0D0D0F?style=for-the-badge&logo=linux&logoColor=E4E4E7" alt="Linux" />
   <img src="https://img.shields.io/badge/Android-0D0D0F?style=for-the-badge&logo=android&logoColor=D4D4D8" alt="Android" />
   <img src="https://img.shields.io/badge/Git-0D0D0F?style=for-the-badge&logo=git&logoColor=C8554C" alt="Git" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/ascii-footer.svg" width="900" alt="Tamat21 // Томатик" />
 </div>
