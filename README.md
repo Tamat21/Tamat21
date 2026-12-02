@@ -7,7 +7,7 @@
 <h2 align="center">Скиллы экономии токенов для Google Antigravity</h2>
 
 <p align="center">
-  Серия моих плагинов и скиллов для снижения расхода токенов и времени ожидания в Google Antigravity. Лучше ставить все три вместе — каждый закрывает свой источник потерь:
+  Серия моих плагинов и скиллов для снижения расхода токенов и времени ожидания в Google Antigravity. Лучше ставить все четыре вместе — каждый закрывает свой источник потерь:
 </p>
 
 <div align="center">
@@ -17,6 +17,7 @@
 | **[antigravity-codemode](https://github.com/Tamat21/antigravity-codemode)** | QuickJS WASM REPL и ленивый MCP-шлюз | `−24.9%` ходов, `−12.6%` квоты, `~2.7–4.1 ч` за 10 дней |
 | **[antigravity-lean-coding](https://github.com/Tamat21/antigravity-lean-coding)** | Минимальные полные правки без повторных чтений | `−18.6%` стоимости, `−20.5%` времени, `−32.7%` кода и тестов |
 | **[antigravity-read-guard-lite](https://github.com/Tamat21/antigravity-read-guard-lite)** | Тихий `PreToolUse`-хук на `read_file` и правила контекста | `−5–8%` квоты и `~1–1.5 ч` авто (`−10–15%` с `/compact`) |
+| **[antigravity-ast-grep](https://github.com/Tamat21/antigravity-ast-grep)** | Tree-sitter `outline`, AST-поиск и пакетные codemod без MCP | `−35–60` ходов, `~8–15M` кэша и `~16–30 мин` за 7 дней |
 
 </div>
 
