@@ -15,10 +15,12 @@
 | Репозиторий | Что делает | Реальная экономия |
 | :--- | :--- | :--- |
 | **[antigravity-codemode](https://github.com/Tamat21/antigravity-codemode)** | QuickJS WASM REPL и ленивый MCP-шлюз | `−24.9%` ходов, `−12.6%` квоты, `~2.7–4.1 ч` за 10 дней |
-| **[antigravity-lean-coding](https://github.com/Tamat21/antigravity-lean-coding)** | Минимальные полные правки без повторных чтений | `−18.6%` стоимости, `−20.5%` времени, `−32.7%` кода и тестов |
-| **[antigravity-read-guard-lite](https://github.com/Tamat21/antigravity-read-guard-lite)** | Тихий `PreToolUse`-хук на `read_file` и правила контекста | `−5–8%` квоты и `~1–1.5 ч` авто (`−10–15%` с `/compact`) |
+| **[antigravity-lean-coding](https://github.com/Tamat21/antigravity-lean-coding)** | Минимальные полные правки и запрет перезаписи больших файлов целиком | `−18.6%` стоимости, `−20.5%` времени, `−32.7%` кода и тестов |
+| **[antigravity-read-guard-lite](https://github.com/Tamat21/antigravity-read-guard-lite)** | Тихий `PreToolUse`-хук на `read_file` (широкие диапазоны + spill-файлы) | `−5–8%` квоты и `~1–1.5 ч` авто (`−10–15%` с `/compact`) |
+| **[antigravity-cache-shield](https://github.com/Tamat21/antigravity-cache-shield)** | Защита Prompt Cache: Plan Mode `>=80K`, картинки `>=150K`, баннер TTL | `−5.4–7.6%` квоты авто (до `−10.1%` с TTL-подсказками) |
 | **[antigravity-ast-grep](https://github.com/Tamat21/antigravity-ast-grep)** | Tree-sitter `outline`, AST-поиск и пакетные codemod без MCP | `−35–60` ходов, `~8–15M` кэша и `~16–30 мин` за 7 дней |
 | **[antigravity-lean-review](https://github.com/Tamat21/antigravity-lean-review)** | On-demand ревью diff, аудит репо (поломки вне diff) и учёт `shortcut:` | `100%` багов вне diff (vs `78%`), `~5–15 мин/нед`, 0 правил в `AGENTS.md` |
+| **[antigravity-token-audit](https://github.com/Tamat21/antigravity-token-audit)** | On-demand профайлер сессий, MCP-диета и замер «до / после» | Read-only аудит за 2 с, `0` правил в `AGENTS.md`, `0` хуков |
 
 </div>
 
