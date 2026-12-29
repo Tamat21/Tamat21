@@ -14,8 +14,8 @@
 
 | Проект / Материал | Что внутри | Результат |
 | :--- | :--- | :--- |
-| **[tu104-gpc0-software-unlock](https://github.com/Tamat21/tu104-gpc0-software-unlock)** | Первый в мире чисто программный волатильный анлок целиком отключённого `GPC0` (Two-Pass PCIe FLR) | RTX 2060 TU104: `30 → 44 SM` (`2 816 CUDA`, `+46.7%`), `2× Tensor` (`77.83 TFLOPS`), `+26.7%` Superposition |
-| **[TU104 FBP / LTC / ROP & BGA Mod Guide](https://github.com/Tamat21/tu104-gpc0-software-unlock/blob/main/docs/tu104-fbp-ltc-rop-nvdec-research.md)** | Карта фьюзов `TU104` (`0x21xxx`), разбор кроссбара, чек-лист дефектных LTC перед BGA-пайкой и аудит `NVDEC1` | Схемы `256-бит / 8 ГБ` и `224-бит / 7 ГБ` (`HALF_FBPA`), верификация по VBIOS, `gsp_tu10x` и `nvgpu` |
+| **[tu104-gpc0-software-unlock](https://github.com/Tamat21/tu104-gpc0-software-unlock)** ([RU](https://github.com/Tamat21/tu104-gpc0-software-unlock/blob/main/README.ru.md)) | Первый в мире чисто программный волатильный анлок целиком отключённого `GPC0` (Two-Pass PCIe FLR) | RTX 2060 TU104: `30 → 44 SM` (`2 816 CUDA`, `+46.7%`), `2× Tensor` (`77.83 TFLOPS`), `+26.7%` Superposition |
+| **[TU104 FBP / LTC / ROP & BGA Mod Guide](https://github.com/Tamat21/tu104-gpc0-software-unlock/blob/main/docs/tu104-fbp-ltc-rop-nvdec-research.ru.md)** ([EN](https://github.com/Tamat21/tu104-gpc0-software-unlock/blob/main/docs/tu104-fbp-ltc-rop-nvdec-research.md)) | Карта фьюзов `TU104` (`0x21xxx`), разбор кроссбара, чек-лист дефектных LTC перед BGA-пайкой и аудит `NVDEC1` | Схемы `256-бит / 8 ГБ` и `224-бит / 7 ГБ` (`HALF_FBPA`), верификация по VBIOS, `gsp_tu10x` и `nvgpu` |
 
 </div>
 
