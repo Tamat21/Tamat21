@@ -7,16 +7,17 @@
 <h2 align="center">GPU Reverse Engineering & Hardware Research</h2>
 
 <p align="center">
-  Исследования архитектуры NVIDIA Turing (TU104), обратимый софтовый анлок и документация для моддинга видеокарт:
+  Исследования архитектур NVIDIA Turing (TU104) и Ampere (GA104M), обратимые софтовые анлоки, веб-инструменты и документация для моддинга видеокарт:
 </p>
 
 <div align="center">
 
 | Проект / Материал | Что внутри | Результат |
 | :--- | :--- | :--- |
-| **[tu104-gpc0-software-unlock](https://github.com/Tamat21/tu104-gpc0-software-unlock)** ([RU](https://github.com/Tamat21/tu104-gpc0-software-unlock/blob/main/README.ru.md)) | Первый в мире чисто программный обратимый анлок целиком отключённого `GPC0` (Two-Pass PCIe FLR) | RTX 2060 TU104: `30 → 44 SM` (`2 816 CUDA`, `+46.7%`), `2× Tensor` (`77.83 TFLOPS`), `+26.7%` Superposition |
-| **[TU104 FBP / LTC / ROP & BGA Mod Guide](https://github.com/Tamat21/tu104-gpc0-software-unlock/blob/main/docs/tu104-fbp-ltc-rop-nvdec-research.ru.md)** ([EN](https://github.com/Tamat21/tu104-gpc0-software-unlock/blob/main/docs/tu104-fbp-ltc-rop-nvdec-research.md))
-- **[`nv-ssdiag-analyzer` (ssdiag workbench)](https://github.com/Tamat21/nv-ssdiag-analyzer)** ([Live App](https://tamat21.github.io/nv-ssdiag-analyzer/)) — 100% client-side `ssdiag.txt` & `loader.log` analyzer, interactive GPU die floorplan visualizer, safe `tx.ini` generator, and one-click GitHub privacy sanitizer (EN/RU) | Карта фьюзов `TU104` (`0x21xxx`), разбор кроссбара, чек-лист дефектных LTC перед BGA-пайкой и аудит `NVDEC1` | Схемы `256-бит / 8 ГБ` и `224-бит / 7 ГБ` (`HALF_FBPA`), верификация по VBIOS, `gsp_tu10x` и `nvgpu` |
+| **[ga104m-ampere-unlock-research](https://github.com/Tamat21/ga104m-ampere-unlock-research)** ([RU](https://github.com/Tamat21/ga104m-ampere-unlock-research/blob/main/reports/ga104m_pch_glitch_48sm_breakthrough_report_ru.md) · [Issue #1](https://github.com/Tamat21/ga104m-ampere-unlock-research/issues/1)) | Чисто программный PCH GPIO power-glitch без пайки, живой волатильный анлок `46 → 48 SM`, таблица SEC2 BROM и PL3 `HSMODE` запуск `GSP FWSEC` через PIO (`v2.3.1`, Zero-Code-43) | RTX 3070 Ti Laptop `GA104M`: **4/5 шагов доказано** (`DSOV=0`, `48/48 SM / 6 144 CUDA`, `SCTL=0x3002`; финализируем Step 5) |
+| **[tu104-gpc0-software-unlock](https://github.com/Tamat21/tu104-gpc0-software-unlock)** ([RU](https://github.com/Tamat21/tu104-gpc0-software-unlock/blob/main/README.ru.md)) | Первый в мире чисто программный обратимый анлок целиком отключённого `GPC0` (Two-Pass PCIe FLR, вошло в `nv-uefi-unlocker v2.3.0-rc7`) | RTX 2060 TU104: `30 → 44 SM` (`2 816 CUDA`, `+46.7%`), `2× Tensor` (`77.83 TFLOPS`), `+26.7%` Superposition |
+| **[nv-ssdiag-analyzer](https://github.com/Tamat21/nv-ssdiag-analyzer)** ([Live App](https://tamat21.github.io/nv-ssdiag-analyzer/)) | 100% клиентский веб-инструмент анализа `ssdiag.txt` и `loader.log`, интерактивная карта кристалла `GPC × TPC`, генератор `tx.ini` и очистка приватных данных (EN/RU) | Разбор Turing / Ampere / Ada, экспорт PNG-карточки и готового Markdown для GitHub |
+| **[TU104 FBP / LTC / ROP & BGA Mod Guide](https://github.com/Tamat21/tu104-gpc0-software-unlock/blob/main/docs/tu104-fbp-ltc-rop-nvdec-research.ru.md)** ([EN](https://github.com/Tamat21/tu104-gpc0-software-unlock/blob/main/docs/tu104-fbp-ltc-rop-nvdec-research.md)) | Карта фьюзов `TU104` (`0x21xxx`), разбор кроссбара, чек-лист дефектных LTC перед BGA-пайкой и аудит `NVDEC1` | Схемы `256-бит / 8 ГБ` и `224-бит / 7 ГБ` (`HALF_FBPA`), верификация по VBIOS, `gsp_tu10x` и `nvgpu` |
 
 </div>
 
